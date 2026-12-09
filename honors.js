@@ -16,6 +16,7 @@ var honorsData = [
     { title: '全球校园人工智能算法精英大赛（算法创新赛）', desc: '作品《\u201C翼\u201D览无余\u2014\u2014风电机组故障智能检测系统》，省级二等奖', date: '2025.11', category: 'ai', image: 'images/创新省.jpg' },
     { title: '河北省大学生创新大赛', desc: '作品《\u201C翼\u201D览无余\u2014\u2014风电叶片智能检测系统领跑者》，省级一等奖', date: '2025.12', category: 'ai', image: 'images/国创省.jpg' },
     { title: '中国大学生计算机设计大赛', desc: '作品《锐视\u00B7智能视觉工程》，省级二等奖', date: '2024.06', category: 'ai', image: 'images/鸡舍.jpg' },
+    { title: '睿抗机器人开发者大赛（RAICOM）', desc: '作品《多视角、多场景天气图片分类》，省级三等奖', date: '2026.07', category: 'ai', image: 'images/raicom.jpg' },
     { title: '中国机器人及人工智能大赛', desc: '作品《仿生机器人单人舞》，省级三等奖', date: '2026.01', category: 'ai', image: 'images/单人舞蹈.jpg' },
     { title: '中国机器人及人工智能大赛', desc: '作品《仿生机器人多人舞》，省级优秀奖', date: '2026.01', category: 'ai', image: 'images/多人舞蹈.jpg' },
     { title: '\u201C华青杯\u201D全国大学生人工智能大赛', desc: '二等奖', date: '2024.09', category: 'ai', image: 'images/华青杯.jpg' },
